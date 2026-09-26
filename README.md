@@ -53,7 +53,7 @@ AIAgentProject/
 │
 ├── workflows/
 │   ├── Load_FAQ.json
-│   └── Project_Work.json
+│   └── Customer_Support.json
 │
 ├── data/
 │   ├── tickets.json
@@ -101,7 +101,7 @@ I workflow utilizzano i seguenti percorsi:
 2. Avvia il container n8n.
 3. Importa i workflow:
    - workflows/Load_FAQ.json
-   - workflows/Project_Work.json
+   - workflows/Customer_Support.json
 4. Configura le credenziali OpenAI.
 5. Verifica che i nodi Read/Write Files utilizzino i seguenti percorsi:
 
@@ -123,7 +123,7 @@ Eseguire il workflow **Load FAQ** per:
 
 ### 2. Elaborazione dei ticket
 
-Eseguire il workflow **Project Work**.
+Eseguire il workflow **Customer Support**.
 
 Il workflow:
 

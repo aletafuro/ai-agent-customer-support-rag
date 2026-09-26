@@ -11,7 +11,7 @@ L'agente analizza ogni richiesta, recupera le informazioni del cliente, consulta
 La soluzione è composta da due workflow:
 
 - **Load FAQ**: genera gli embedding della knowledge base e li carica nel Simple Vector Store.
-- **Project Work**: elabora i ticket, recupera i dati del cliente, interroga il Vector Store tramite AI Agent e produce un output JSON.
+- **Customer Support**: elabora i ticket, recupera i dati del cliente, interroga il Vector Store tramite AI Agent e produce un output JSON.
 
 ## 3. Tecnologie
 
